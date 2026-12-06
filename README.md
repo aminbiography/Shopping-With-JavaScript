@@ -61,7 +61,7 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 
 
 
-# Shopping With JavaScript
+# JavaScriptUI | Shopping
 
 <p align="center">
   <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-16-skyblue?style=for-the-badge" alt="aminbiography | Repository No. 16">
@@ -69,45 +69,100 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 </p>
 
 <p align="center">
-  A JavaScript-based shopping web project focused on web development and interactive web application concepts.
+  A JavaScript-powered shopping web application featuring product browsing, live search, interactive shopping cart functionality, and real-time price calculations.
+</p>
+
+<p align="center">
+  <a href="https://aminbiography.github.io/Shopping-With-JavaScript/">Live Demo</a> ·
+  <a href="https://github.com/aminbiography/Shopping-With-JavaScript">GitHub Repository</a>
 </p>
 
 ---
 
 ## Project Overview
 
-**Shopping With JavaScript** is a web development project built around JavaScript and its role in creating interactive shopping experiences.
+**JavaScriptUI | Shopping** is a shopping web application developed using HTML5, CSS3, and JavaScript. The project demonstrates how JavaScript can bring shopping interfaces to life through dynamic product interactions, search functionality, and real-time shopping cart calculations.
 
-The project brings together HTML-based page structure, JavaScript functionality, and visual resources to explore the development of a shopping-oriented web application.
+The application provides a product catalog where users can explore available items, search for products, add selected items to their shopping cart, and view an updated summary of their selections.
 
-It is part of a practical learning journey focused on strengthening JavaScript programming skills and applying web development concepts through implementation.
+It also includes an interactive custom-item entry card that allows users to specify product prices and quantities, extending the shopping experience beyond the predefined catalog.
+
+Developed as part of a practical web development learning journey, this project focuses on applying JavaScript programming concepts to an interactive shopping application.
+
+## Live Application
+
+<details>
+<summary><strong>Explore the live project</strong></summary>
+
+Visit the deployed application:
+
+**[JavaScriptUI | Shopping — Open Live Website](https://aminbiography.github.io/Shopping-With-JavaScript/)**
+
+</details>
+
+## Project Preview
+
+<p align="center">
+  <img src="View-Design-Shopping-With-JavaScript.png" alt="JavaScriptUI Shopping Application Design Preview" width="850">
+</p>
+
+<p align="center">
+  <em>Visual design reference for the Shopping With JavaScript project.</em>
+</p>
+
+## Features & Functionality
+
+### Product Catalog
+
+- Displays available shopping products.
+- Presents product images, descriptions, prices, and stock quantities.
+- Organizes product information within a shopping interface.
+
+### Custom Item Entry
+
+- Includes an interactive custom-item card associated with Vue.js.
+- Allows users to enter custom product prices and quantities.
+- Provides an additional way to add customized items to the shopping cart.
+
+### Live Product Search
+
+- Includes a search field in the application header.
+- Filters available products dynamically based on search input.
+
+### Interactive Shopping Cart
+
+- Supports adding selected products to the shopping cart.
+- Displays item numbers, product names, unit prices, and quantities.
+- Updates cart calculations in real time.
+- Presents individual item costs and the overall product count.
+
+## Technologies & Tools
+
+| Technology | Application |
+|---|---|
+| HTML5 | Web page structure and content |
+| CSS3 | Styling, product cards, and responsive grid layout |
+| JavaScript (ES6) | Application functionality and interactive behavior |
+| DOM Manipulation | Dynamic product and shopping cart interactions |
+| Vue.js | Interactive custom-item card |
+| GitHub Pages | Application deployment |
 
 ## Project Information
 
 | Attribute | Details |
 |---|---|
-| Project Name | Shopping With JavaScript |
+| Project Name | JavaScriptUI \| Shopping |
 | Project Type | Shopping Web Application |
 | Development Approach | Study-Based Development |
 | Primary Language | JavaScript |
 | Markup Language | HTML5 |
-| Main Entry Point | `index.html` |
-| JavaScript File | `index.js` |
+| Styling | CSS3 |
+| Main HTML File | `index.html` |
+| Main JavaScript File | `index.js` |
 | Additional Script | `test.js` |
+| Deployment Platform | GitHub Pages |
 | Repository | Repository No. 16 |
 | Maintained By | Mohammad Aminul Islam |
-
-## Project Preview
-
-The repository includes a visual design reference.
-
-## Technologies & Resources
-
-| Technology / Resource | Purpose |
-|---|---|
-| HTML5 | Web page structure |
-| JavaScript | Application logic and interactivity |
-| PNG / JPG Images | Visual assets and project resources |
 
 ## Repository Structure
 
@@ -131,13 +186,13 @@ Shopping-With-JavaScript/
 
 ## Getting Started
 
-Follow these steps to explore the project locally.
+Follow the instructions below to run the project on your local machine.
 
 ### Prerequisites
 
 - A modern web browser
-- A code editor, such as Visual Studio Code
-- Basic knowledge of HTML and JavaScript
+- Git
+- A code editor such as Visual Studio Code
 
 ### 1. Clone the Repository
 
@@ -151,32 +206,51 @@ git clone https://github.com/aminbiography/Shopping-With-JavaScript.git
 cd Shopping-With-JavaScript
 ```
 
-### 3. Open the Project
+### 3. Run the Application
 
-Open `index.html` in your preferred browser, or use the Live Server extension in Visual Studio Code.
+Open `index.html` directly in your web browser.
 
-## Learning Focus
+Alternatively, use the Live Server extension in Visual Studio Code to launch the application through a local development server.
 
-This project contributes to practical learning in:
+## Learning Objectives
 
-- JavaScript programming
-- HTML document structure
-- Web application development
-- Organizing JavaScript source files
-- Working with image assets
-- Applying programming concepts to a shopping-oriented web project
+This project provides practical experience with:
 
-## Project Resources
+- JavaScript programming and ES6 concepts.
+- HTML5 document structure and CSS3 styling.
+- DOM manipulation and dynamic interface updates.
+- Product catalog presentation and search filtering.
+- Shopping cart interactions and price calculations.
+- Managing product quantities and custom item entries.
+- Integrating JavaScript functionality into a shopping-oriented web application.
+- Applying web development concepts through practical implementation.
 
-- **GitHub Repository:** [Shopping With JavaScript](https://github.com/aminbiography/Shopping-With-JavaScript)
-- **Design Reference:** `View-Design-Shopping-With-JavaScript.png`
-- **Main HTML File:** `index.html`
-- **Main JavaScript File:** `index.js`
-- **Additional JavaScript File:** `test.js`
+## Project Resources & References
+
+| Resource | Link |
+|---|---|
+| GitHub Repository | [Shopping With JavaScript](https://github.com/aminbiography/Shopping-With-JavaScript) |
+| Live Application | [JavaScriptUI \| Shopping](https://aminbiography.github.io/Shopping-With-JavaScript/) |
+| Design Reference | `View-Design-Shopping-With-JavaScript.png` |
+| Main HTML File | `index.html` |
+| Main JavaScript File | `index.js` |
+| Additional JavaScript File | `test.js` |
+
+## Development & Future Opportunities
+
+The project establishes a foundation for exploring additional shopping application concepts, including:
+
+- Expanded product catalog organization.
+- Enhanced shopping cart interactions.
+- Additional product filtering and sorting capabilities.
+- Improved shopping interface experiences.
+- Further JavaScript-based application functionality.
 
 ## About the Project
 
-Shopping With JavaScript represents a practical step in exploring JavaScript-based web development. By working with a shopping-oriented project, the repository contributes to building programming experience and understanding how web technologies come together to create interactive applications.
+**JavaScriptUI | Shopping** represents a practical application of JavaScript in web development. By combining product browsing, dynamic search, custom item entry, and interactive shopping cart calculations, the project demonstrates how programming concepts can be translated into a functional shopping experience.
+
+It is part of the **aminbiography** development portfolio, documenting practical projects and continued exploration of web technologies.
 
 ---
 
@@ -184,7 +258,7 @@ Shopping With JavaScript represents a practical step in exploring JavaScript-bas
 
 **Mohammad Aminul Islam**
 
-- GitHub: [@aminbiography](https://github.com/aminbiography)
+- **GitHub:** [@aminbiography](https://github.com/aminbiography)
 
 ---
 
@@ -193,5 +267,5 @@ Shopping With JavaScript represents a practical step in exploring JavaScript-bas
 </p>
 
 <p align="center">
-  #ShoppingWithJavaScript #JavaScript #HTML5 #WebDevelopment #JavaScriptProjects #aminbiography
+  #JavaScriptUI #ShoppingWithJavaScript #JavaScript #ES6 #HTML5 #CSS3 #VueJS #WebDevelopment #ShoppingCart #aminbiography
 </p>
