@@ -1,5 +1,5 @@
-// const firstName = "Rokib";
-// const lastName = "hasan";
+// const firstName = "Amein";
+// const lastName = "Biography";
 
 // const fullName = `${firstName} ${lastName} ${7 + 5}`;
 // console.log(fullName);
