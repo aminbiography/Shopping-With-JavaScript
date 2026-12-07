@@ -104,6 +104,8 @@ Shopping-With-JavaScript/
 │   └── vue-js.jpg
 │
 ├── README.md
+├── View-Design-Shopping-Order-With-JavaScript.pdf
+├── View-Design-Shopping-With-JavaScript.pdf
 ├── View-Design-Shopping-With-JavaScript.png
 ├── index.html
 ├── index.js
