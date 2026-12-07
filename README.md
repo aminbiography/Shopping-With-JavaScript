@@ -1,7 +1,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-16-skyblue?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 16">
   <img src="https://img.shields.io/badge/Development-Study--Based%20Development-purple?style=for-the-badge&labelColor=green" alt="Study-Based Development">
-</p>
+</p>  
 
 <p align="center">
   A JavaScript-powered shopping web application featuring product browsing, live search, interactive shopping cart functionality, and real-time price calculations.
