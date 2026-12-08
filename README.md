@@ -1,4 +1,4 @@
-<p align="center">  
+<p align="center">   
   <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-17-skyblue?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 17">
    <img src="https://img.shields.io/static/v1?label=Development&amp;message=Study%20Based&amp;color=purple&amp;style=for-the-badge&amp;labelColor=green" alt="Development - Study Based">
 </p>  
